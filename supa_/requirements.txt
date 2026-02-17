@@ -1,0 +1,9 @@
+langchain
+langchain-community 
+pandas 
+langchain-groq 
+psycopg2-binary
+sqlalchemy
+langchain-core 
+supabase
+ langchain-schema 
